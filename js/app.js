@@ -214,7 +214,7 @@ function rendreSelection() {
   el.querySelectorAll('button').forEach(b => b.addEventListener('click', () => maj({ [b.dataset.k]: null })));
 }
 function rendrePied() {
-  document.getElementById('pied').innerHTML = `المصدر: ${CONFIG.source} · تاريخ البيانات: ${fDate(X.dateFin)} · الرخصة: <span class="num">${CONFIG.licence}</span> · <a href="${CONFIG.site}">iqraama3i.org</a><br>إعداد: ${CONFIG.auteurs.map(esc).join(' و')} · مقرر «سرد البيانات» <span class="num">2026–2027</span>`;
+  document.getElementById('pied').innerHTML = `المصدر: ${CONFIG.source} · تاريخ البيانات: ${fDate(X.dateFin)} · الرخصة: <span class="num">${CONFIG.licence}</span> · <a href="${CONFIG.site}">iqraama3i.org</a><br>إعداد: ${CONFIG.auteurs.map(n => `<bdi>${esc(n)}</bdi>`).join(' و')} · مقرر «سرد البيانات» <span class="num">2026–2027</span>`;
 }
 
 // ================================================================== PAGE 1 · الملخص
